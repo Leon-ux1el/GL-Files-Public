@@ -1,0 +1,5 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+ <item android:drawable="@color/icon_background"/>
+ <item android:drawable="@drawable/kali_folder"/>
+ <item android:drawable="@drawable/gl_monogram"/>
+</layer-list>

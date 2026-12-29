@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.gl.files.taptest">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="28" />
+    <application android:label="GL Files tap regression" android:debuggable="true" />
+    <instrumentation android:name="com.gl.files.TapRegression" android:targetPackage="com.gl.files" />
+</manifest>
